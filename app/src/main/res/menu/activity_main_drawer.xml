@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:showIn="navigation_view">
+
+    <!-- IMAGE TOOLS -->
+    <group android:checkableBehavior="single">
+        <item
+            android:id="@+id/nav_image_tools"
+            android:title="Image Tools"
+            android:enabled="false" /> <!-- Category header -->
+
+        <item
+            android:id="@+id/nav_rm_img_background"
+            android:icon="@drawable/rm_img_background"
+            android:title="Remove Background" />
+<!--        <item-->
+<!--            android:id="@+id/nav_resize"-->
+<!--            android:icon="@drawable/ic_menu_camera"-->
+<!--            android:title="Resize" />-->
+<!--        <item-->
+<!--            android:id="@+id/nav_crop"-->
+<!--            android:icon="@drawable/ic_menu_camera"-->
+<!--            android:title="Crop" />-->
+<!--        <item-->
+<!--            android:id="@+id/nav_format_conversion"-->
+<!--            android:icon="@drawable/ic_menu_camera"-->
+<!--            android:title="Format Conversion" />-->
+<!--        <item-->
+<!--            android:id="@+id/nav_compression"-->
+<!--            android:icon="@drawable/ic_menu_camera"-->
+<!--            android:title="Compression" />-->
+<!--        <item-->
+<!--            android:id="@+id/nav_filters_effects"-->
+<!--            android:icon="@drawable/ic_menu_camera"-->
+<!--            android:title="Filters and Effects" />-->
+<!--        <item-->
+<!--            android:id="@+id/nav_watermark"-->
+<!--            android:icon="@drawable/ic_menu_camera"-->
+<!--            android:title="Watermark" />-->
+    </group>
+
+    <!-- VIDEO TOOLS -->
+<!--    <group android:checkableBehavior="single">-->
+<!--        <item-->
+<!--            android:id="@+id/nav_video_tools"-->
+<!--            android:title="Video Tools"-->
+<!--            android:enabled="false" />-->
+
+<!--        <item-->
+<!--            android:id="@+id/nav_extract_frames"-->
+<!--            android:icon="@drawable/ic_menu_camera"-->
+<!--            android:title="Extract Frames" />-->
+<!--        <item-->
+<!--            android:id="@+id/nav_to_audio"-->
+<!--            android:icon="@drawable/ic_menu_camera"-->
+<!--            android:title="To Audio" />-->
+<!--        <item-->
+<!--            android:id="@+id/nav_video_player"-->
+<!--            android:icon="@drawable/ic_menu_camera"-->
+<!--            android:title="Video Player" />-->
+<!--    </group>-->
+
+<!--    &lt;!&ndash; AUDIO TOOLS &ndash;&gt;-->
+<!--    <group android:checkableBehavior="single">-->
+<!--        <item-->
+<!--            android:id="@+id/nav_audio_tools"-->
+<!--            android:title="Audio Tools"-->
+<!--            android:enabled="false" />-->
+
+<!--        <item-->
+<!--            android:id="@+id/nav_trim_split"-->
+<!--            android:icon="@drawable/ic_menu_camera"-->
+<!--            android:title="Trim and Split" />-->
+<!--        <item-->
+<!--            android:id="@+id/nav_adjust_volume"-->
+<!--            android:icon="@drawable/ic_menu_camera"-->
+<!--            android:title="Adjust Volume" />-->
+<!--        <item-->
+<!--            android:id="@+id/nav_playback_speed"-->
+<!--            android:icon="@drawable/ic_menu_camera"-->
+<!--            android:title="Playback Speed" />-->
+<!--        <item-->
+<!--            android:id="@+id/nav_record_audio"-->
+<!--            android:icon="@drawable/ic_menu_camera"-->
+<!--            android:title="Record Audio" />-->
+<!--        <item-->
+<!--            android:id="@+id/nav_audio_visualizer"-->
+<!--            android:icon="@drawable/ic_menu_camera"-->
+<!--            android:title="Audio Visualizer" />-->
+<!--    </group>-->
+
+<!--    &lt;!&ndash; DOCUMENT TOOLS &ndash;&gt;-->
+<!--    <group android:checkableBehavior="single">-->
+<!--        <item-->
+<!--            android:id="@+id/nav_document_tools"-->
+<!--            android:title="Document Tools"-->
+<!--            android:enabled="false" />-->
+
+<!--        <item-->
+<!--            android:id="@+id/nav_ocr"-->
+<!--            android:icon="@drawable/ic_menu_camera"-->
+<!--            android:title="OCR" />-->
+<!--        <item-->
+<!--            android:id="@+id/nav_pdf_viewer"-->
+<!--            android:icon="@drawable/ic_menu_camera"-->
+<!--            android:title="PDF Viewer" />-->
+<!--        <item-->
+<!--            android:id="@+id/nav_pdf_watermark"-->
+<!--            android:icon="@drawable/ic_menu_camera"-->
+<!--            android:title="PDF Watermark" />-->
+<!--        <item-->
+<!--            android:id="@+id/nav_pdf_split_merge"-->
+<!--            android:icon="@drawable/ic_menu_camera"-->
+<!--            android:title="PDF Split/Merge" />-->
+<!--    </group>-->
+
+<!--    &lt;!&ndash; UTILITIES &ndash;&gt;-->
+<!--    <group android:checkableBehavior="single">-->
+<!--        <item-->
+<!--            android:id="@+id/nav_utilities"-->
+<!--            android:title="Utilities"-->
+<!--            android:enabled="false" />-->
+
+<!--        <item-->
+<!--            android:id="@+id/nav_file_metadata"-->
+<!--            android:icon="@drawable/ic_menu_camera"-->
+<!--            android:title="File Metadata" />-->
+<!--        <item-->
+<!--            android:id="@+id/nav_base64"-->
+<!--            android:icon="@drawable/ic_menu_camera"-->
+<!--            android:title="Base64 Encoder/Decoder" />-->
+<!--        <item-->
+<!--            android:id="@+id/nav_file_encryption"-->
+<!--            android:icon="@drawable/ic_menu_camera"-->
+<!--            android:title="File Encryption" />-->
+<!--    </group>-->
+</menu>

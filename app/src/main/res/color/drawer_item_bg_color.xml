@@ -1,0 +1,8 @@
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Active / Checked -->
+    <item android:color="@color/white" android:state_checked="true" />
+    <!-- Enabled / Default -->
+    <item android:color="@color/white" android:state_enabled="true" />
+    <!-- Fallback -->
+    <item android:color="@color/white" />
+</selector>
